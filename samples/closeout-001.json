@@ -1,0 +1,25 @@
+{
+  "type": "closeout_package",
+  "project_name": "Main Street Commercial Renovation",
+  "project_number": "2026-047",
+  "contractor": "Field Operators LLC",
+  "owner": "Example Owner Corp",
+  "substantial_completion_date": "2026-11-15",
+  "as_builts": [
+    {"sheet_number": "A-101", "description": "Floor Plan - Final markup", "file_hash": "sha256:examplehash1"},
+    {"sheet_number": "M-201", "description": "Mechanical as-built", "file_hash": "sha256:examplehash2"}
+  ],
+  "warranties": [
+    {"equipment": "Rooftop HVAC Unit #1", "manufacturer": "Carrier", "duration_years": 5, "start_date": "2026-11-20", "certificate_hash": "sha256:warrhash1"}
+  ],
+  "om_manuals": [
+    {"system": "HVAC", "manual_hash": "sha256:omhash1", "pages": 48},
+    {"system": "Electrical", "manual_hash": "sha256:omhash2", "pages": 32}
+  ],
+  "training_records": [
+    {"topic": "HVAC Operations", "date": "2026-11-18", "attendees_count": 4, "signoff_hash": "sha256:trainhash1"}
+  ],
+  "final_punch_status": "closed",
+  "lien_waivers_included": true,
+  "notes": "All systems commissioned. Ready for owner occupancy."
+}
